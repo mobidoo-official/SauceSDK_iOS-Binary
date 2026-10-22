@@ -400,6 +400,8 @@ SWIFT_CLASS("_TtC8SauceSDK13ChatInputView")
 @interface ChatInputView : UIView
 - (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
+@property (nonatomic, readonly) CGSize intrinsicContentSize;
+- (void)layoutSubviews;
 @end
 
 @class UITextView;
@@ -1015,6 +1017,8 @@ SWIFT_CLASS("_TtC8SauceSDK13ChatInputView")
 @interface ChatInputView : UIView
 - (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
+@property (nonatomic, readonly) CGSize intrinsicContentSize;
+- (void)layoutSubviews;
 @end
 
 @class UITextView;
